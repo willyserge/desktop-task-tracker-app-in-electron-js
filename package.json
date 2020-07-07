@@ -4,12 +4,12 @@
   "description": "",
   "main": "main.js",
   "dependencies": {
-    "electron": "^6.0.9",
+    "electron": "^9.1.0",
     "electron-reload": "^1.5.0"
   },
   "devDependencies": {},
   "scripts": {
-    "start": "electron ."
+    "start": "node init && electron ."
   },
   "keywords": [],
   "author": "",
